@@ -1,1 +1,1 @@
-Nuevo texto en nueva-rama
+Texto distinto en nueva-rama
